@@ -29,11 +29,25 @@ The app's key feature is its movable, on-screen overlay, allowing you to monitor
 ## Core Features
 
 - **Live Data Monitoring:** Access key metrics like RSRP, RSRQ, SINR, PCI, and Cell ID in real-time.
-- **Broad Technology Support:** Works with GSM, WCDMA, LTE, and both 5G NSA & 5G SA modes.
+- **Broad Technology Support:** Works with GSM, WCDMA, LTE, and **LTE+ (Carrier Aggregation)**, plus both 5G NSA & 5G SA modes.
 - **Dual SIM Capability:** Reads data from both SIM cards simultaneously on supported devices.
-- **Convenient Floating Overlay:** A persistent, on-screen window displays network info anywhere on your device.
+- **Customizable Floating Overlay:** A persistent on-screen window that can be customized with adjustable **opacity** and **text sizes**.
+- **Advanced Customization**: Full control over app **theme (Light/Dark/System)** and **font styles** via the settings menu.
 - **GPS Tracking:** Integrates location data to help with signal coverage analysis.
 - **Modern UI:** A clean, Material 3 interface with full support for light and dark themes.
+
+---
+
+## 🚀 Recent Updates
+
+### v1.9: The LTE+ & Accuracy Update
+* **LTE+ (Carrier Aggregation) Detection**: See when your network combines signals for maximum speed, highlighted in green.
+* **Major Accuracy Fixes**: Improved data reliability for 5G NSA (especially on Samsung phones), roaming PLMN display, and 5G band detection.
+
+### v1.7: The Customization & Control Update
+* **Full Settings Menu**: Introduced a comprehensive menu for customization.
+* **UI & Overlay Control**: Added options for app theme, fonts, overlay opacity, and text size.
+* **UX Enhancements**: Implemented haptic feedback and a "Reset to Default" option.
 
 ---
 
